@@ -1,6 +1,6 @@
-Work in progress:
+Work in progress tracking
 
-## ES6 Migrations
+## ES6 Migration
 
 - Get tests working in es6 branch
 - Finish migration (PolygonLayer classes)
