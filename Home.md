@@ -6,3 +6,5 @@ Work in progress tracking
 - [ ] Finish migration (PolygonLayer classes)
 - [ ] Migrate documentation / gh-pages (to make sure everything still works in practice)
 - [ ] Move to master!
+
+## New API plan
